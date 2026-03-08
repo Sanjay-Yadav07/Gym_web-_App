@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="css/bootstrap.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      background-color: rgb(3, 3, 11);
+    }
+
+    input {
+      padding: 1px 7px;
+      border-radius: 4px;
+      font-weight: 700;
+      border: 1px solid black;
+
+
+    }
+
+    label {
+      font-family: 800;
+      color: whitesmoke;
+      font-size: 18px;
+
+    }
+
+    h1 {
+      border-radius: 12px;
+      font-size: 2.3rem;
+      color: whitesmoke;
+      padding-left: 15px;
+      padding-top: 25px;
+
+    }
+
+    p {
+      padding: .2rem;
+      font-size: 16px;
+      color: whitesmoke;
+      z-index: 10;
+
+    }
+
+    .maindiv {
+      background-size: max(1000px, 100vw);
+      width: 100%;
+      height: 110vh;
+      /* background-color: rgb(24, 32, 32); */
+       background-image: url(https://superhumanfitness.com/wp-content/uploads/2020/09/Calorie-Calculator.jpeg);
+      background-color: 100% 100%;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: .7;
+
+    }
+
+
+
+    .container {
+      /* border: 2px solid white;
+      border-radius: 15px; */
+      text-align: center;
+      width: 500px;
+      height: 550px;
+      opacity: .7;
+      background-color: rgb(7, 1, 39);
+      position: absolute;
+      top: 0;
+      /* background-color: black; */
+      position: relative;
+      top: 0;
+    }
+
+    .container:hover {
+      border-radius: 15px;
+      transform: translateY(-5px);
+      box-shadow: 0 40px 40px rgba(12, 223, 78, 0.4);
+      border: 4px solid rgb(240, 216, 36);
+
+    }
+
+
+    button {
+      border-radius: 5px;
+      border: 1px solid white;
+      font-size: x-large;
+      color: rgb(250, 29, 0);
+      height: 40px;
+    }
+
+    button:hover {
+      color: greenyellow;
+      background-color: green;
+    }
+
+    .abmi {
+      color: aliceblue;
+      font-size: x-large;
+      margin: 70px 0px 10px 10px;
+
+    }
+
+    .card {
+      transform: translateY(-5px);
+      box-shadow: 0 40px 40px rgba(8, 219, 39, 0.4);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(59, 130, 246, 0.4);
+    }
+
+    .nh {
+      color: aqua;
+      border-radius: 5px;
+    }
+
+    .nh:hover {
+      background-color: green;
+      color: blue;
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(4, 162, 25, 0.4);
+      border: 2px solid red;
+
+
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <div class="row">
+    <div class="col-sm-12">
+      <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid" style="background-color: rgb(20, 13, 4);padding: 30px;">
+          <ul class="navbar-nav  mb-lg-0">
+            <li>
+              <img src="img/11.svg" alt="">
+            </li>
+            <li style="margin: 10px;">
+              <h2
+                style="font-style: italic; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color: white;">
+                Krishna Gym</h2>
+            </li>
+
+            <li class="nav-item mx-3 mt-2">
+              <a class="nav-link active nh" aria-current="page" href="http://127.0.0.1:5501/index.html"
+                style="color: aliceblue;"> <i class="fa-solid fa-house nh"></i> Home</a>
+            </li>
+
+            <li class="nav-item mx-3 mt-2">
+              <a class="nav-link active nh" aria-current="page" href="login.html" style="color: aliceblue;"> <i
+                  class="fa-solid fa-user nh"></i>
+                Contact Us</a>
+            </li>
+
+            <li class="nav-item mx-3 mt-2">
+              <a class="nav-link active nh" aria-current="page" href="login.html" style="color: aliceblue;"> <i
+                  class="fa-solid fa-user nh"></i>
+                Login</a>
+            </li>
+
+          </ul>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <form class="d-flex mb-lg-0 " role="search">
+              <input class="form-control" style="margin-left: 500px;" type="search" placeholder="Search"
+                aria-label="Search"> <button
+                style="margin: 5px; padding: 5px 30px 5px 30px; font-size: large; background-color: blanchedalmond;"
+                class="nh">Search</button>
+
+            </form>
+
+
+
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+  <!-- Nanbar end -->
+
+  <!-- <div class="maindiv">
+
+    <div class="container">
+      <h1>BMI Caclulator</h1>
+      <form action="">
+
+        <p><label for="">Height in CM:</label> <input type="text" id="height"></p>
+        <p><label for="">Weight in KG:</label> <input type="text" id="weight"></p>
+        <button>Calculate</button>
+        <div class="result-box">
+          <h2 style="color: rgb(235, 228, 29); font-size: xx-large;">Result :</h2>
+          <p id="results"
+            style="color: rgb(245, 35, 35); font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: xx-largen;font-style: italic;">
+          </p>
+        </div>
+
+        <div id="weight-guide">
+          <h2 style="color: aliceblue;"> BMI Weight Guide :</h2>
+          <p>Under Weight = Less than 18.6 kg/m <sup>2</sup></p>
+          <p>Mormal range = 18.6 and 24.9 kg/m <sup>2</sup></p>
+          <p>Over-weight = Greater than 24.9 kg/m <sup>2</sup></p>
+        </div>
+      </form>
+    </div>
+  </div> -->
+
+
+  <div class="row">
+    <div class="col-sm">
+      <div class="maindiv">
+
+        <div class="container">
+          <h1>BMI Caclulator</h1>
+          <form action="" id="frm">
+
+            <p><label for="">Height in CM:</label> <input type="text" id="height"></p>
+            <p><label for="">Weight in KG:</label> <input type="text" id="weight"></p>
+            <button>Calculate</button>
+            <div class="result-box">
+              <h2 style="color: rgb(235, 228, 29); font-size: xx-large;">Result :</h2>
+              
+               <p id="results"
+                style="color: rgb(245, 35, 35); font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: xx-largen;font-style: italic;">
+                </p> 
+            </div>
+
+            <div id="weight-guide">
+              <h2 style="color: aliceblue;"> BMI Weight Guide :</h2>
+              <p>Highly low weight = less than 14 kg/m <sup>2 </p>
+              <p>Under Weight = 14 and 18.6 kg/m <sup>2</sup></p>
+              <p>Normal range = 18.6 and 24.9 kg/m <sup>2</sup></p>
+              <p>Over-weight = Greater than 24.9 kg/m <sup>2</sup></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- about bmi start -->
+  <div class="row ">
+    <div class=" abmi col-sm-11 mx-auto  ">
+      
+      <h1 style="text-align: center;">Brief Summary About Calorie >>> </h1>
+      <div class="row pt-3 pb-3">
+        <div class="col-sm">
+          <div class="card">
+            <img src="img/Calorie-Calculator1-img.png" class="card-img-top" alt="...">
+          </div>
+        </div>
+        <div class="col-sm">
+          <div class="card">
+            <img src="img/Calorie-Calculator2.jpg.crdownload" class="card-img-top" alt="...">
+          </div>
+        </div>
+      </div>
+
+
+      <h5>The Calorie Calculator can be used to estimate the number of calories a person needs to consume each day. This calculator can also provide some simple guidelines for gaining or losing weight..</h5>
+
+      <hr>
+      <h1>Calorie  introduction : </h1>
+      <h5>This Calorie Calculator is based on several equations, and the results of the calculator are based on an estimated average. The Harris-Benedict Equation was one of the earliest equations used to calculate basal metabolic rate (BMR), which is the amount of energy expended per day at rest. It was revised in 1984 to be more accurate and was used up until 1990, when the Mifflin-St Jeor Equation was introduced. The Mifflin-St Jeor Equation also calculates BMR, and has been shown to be more accurate than the revised Harris-Benedict Equation. The Katch-McArdle Formula is slightly different in that it calculates resting daily energy expenditure (RDEE), which takes lean body mass into account, something that neither the Mifflin-St Jeor nor the Harris-Benedict Equation do. Of these equations, the Mifflin-St Jeor Equation is considered the most accurate equation for calculating BMR with the exception that the Katch-McArdle Formula can be more accurate for people who are leaner and know their body fat percentage. The three equations used by the calculator are listed below.
+      </h5>
+ 
+     <h2 style="color: blue; font-style: italic;"> Mifflin-St Jeor Equation:</h2>
+<h3># For men:</h3>
+<h6>BMR = 10W + 6.25H - 5A + 5</h6>
+<h3># For women:</h3>
+    <h6>BMR = 10W + 6.25H - 5A - 161</h6>
+
+  <h2 style="color: blue; font-style: italic;">Revised Harris-Benedict Equation:</h2>
+<h3># For men:</h3>
+<h6>BMR = 13.397W + 4.799H - 5.677A + 88.362<h6>
+<h3># For women:</h3>
+<h6>BMR = 9.247W + 3.098H - 4.330A + 447.593</h6>
+
+<h2 style="color: blue; font-style: italic;">Katch-McArdle Formula:</h2>
+</h6>BMR = 370 + 21.6(1 - F)W</h6>
+
+<h4 style="color: rgb(9, 234, 58); font-style: italic;">where :-</h4>
+<ul>
+<li>W is body weight in kg</li>
+<li>H is body height in cm</li>
+<li>A is age</li>
+<li>F is body fat in percentage</li>
+</ul>
+
+<p>The value obtained from these equations is the estimated number of calories a person can consume in a day to maintain their body-weight, assuming they remain at rest. This value is multiplied by an activity factor (generally 1.2-1.95) dependent on a person's typical levels of exercise, which accounts for times during the day when a person is not at rest. 1 pound, or approximately 0.45 kg, equates to about 3,500 calories. As such, in order to lose 1 pound per week, it is recommended that 500 calories be shaved off the estimate of calories necessary for weight maintenance per day. For example, if a person has an estimated allotment of 2,500 calories per day to maintain body-weight, consuming 2,000 calories per day for one week would theoretically result in 3,500 calories (or 1 pound) lost during the period.
+
+  It is important to remember that proper diet and exercise is largely accepted as the best way to lose weight. It is inadvisable to lower calorie intake by more than 1,000 calories per day, as losing more than 2 pounds per week can be unhealthy, and can result in the opposite effect in the near future by reducing metabolism. Losing more than 2 pounds a week will likely involve muscle loss, which in turn lowers BMR, since more muscle mass results in higher BMR. Excessive weight loss can also be due to dehydration, which is unhealthy. Furthermore, particularly when exercising in conjunction with dieting, maintaining a good diet is important, since the body needs to be able to support its metabolic processes and replenish itself. Depriving the body of the nutrients it requires as part of heavily unhealthy diets can have serious detrimental effects, and weight lost in this manner has been shown in some studies to be unsustainable, since the weight is often regained in the form of fat (putting the participant in a worse state than when beginning the diet). As such, in addition to monitoring calorie intake, it is important to maintain levels of fiber intake as well as other nutritional necessities to balance the needs of the body.</p>
+
+  <h2 style="color: aqua;">Calorie Counting as a Means for Weight Loss</h2>
+  <p style="font-style: italic; color: rgba(250, 235, 215, 0.824); font-size: x-large;">Calorie counting with the intent of losing weight, on its simplest levels, can be broken down into a few general steps:</p>
+  <ol>
+    <li style="margin: 10px 0px 0px 0px;">Determine your BMR using one of the provided equations. If you know your body fat percentage, the Katch-McArdle Formula might be a more accurate representation of your BMR. Remember that the values attained from these equations are approximations and subtracting exactly 500 calories from your BMR will not necessarily result in exactly 1 pound lost per week – it could be less, or it could be more!</li>
+    <li style="margin: 10px 0px 0px 0px;">Determine your weight loss goals. Recall that 1 pound (~0.45 kg) equates to approximately 3500 calories, and reducing daily caloric intake relative to estimated BMR by 500 calories per day will theoretically result in a loss of 1 pound a week. It is generally not advisable to lose more than 2 pounds per week as it can have negative health effects, i.e. try to target a maximum daily calorie reduction of approximately 1000 calories per day. Consulting your doctor and/or a registered dietician nutritionist (RDN) is recommended in cases where you plan to lose more than 2 pounds per week.</li>
+    <li style="margin: 10px 0px 0px 0px;">Choose a method to track your calories and progress towards your goals. If you have a smartphone, there are many easy-to-use applications that facilitate tracking calories, exercise, and progress, among other things. Many, if not all of these, have estimates for the calories in many brand-name foods or dishes at restaurants, and if not, they can estimate calories based on the amount of the individual components of the foods. It can be difficult to get a good grasp on food proportions and the calories they contain – which is why counting calories (as well as any other approach) is not for everyone – but if you meticulously measure and track the number of calories in some of your typical meals, it quickly becomes easier to accurately estimate calorie content without having to actually measure or weigh your food each time. There are also websites that can help to do the same, but if you prefer, manually maintaining an excel spreadsheet or even a pen and paper journal are certainly viable alternatives.</li>
+    <li style="margin: 10px 0px 0px 0px;">Track your progress over time and make changes to better achieve your goals if necessary. Remember that weight loss alone is not the sole determinant of health and fitness, and you should take other factors such as fat vs. muscle loss/gain into account as well. Also, it is recommended that measurements are taken over longer periods of time such as a week (rather than daily) as significant variations in weight can occur simply based on water intake or time of day. It is also ideal to take measurements under consistent conditions, such as weighing yourself as soon as you wake up and before breakfast, rather than at different times throughout the day.</li>
+  </ol>
+
+      <div style=" display: flex; justify-content: center; align-items: center;">
+        <table border="6" >
+          <tr>
+            <th>Classification</th>
+            <th>BMI range - kg/m2</th>
+
+          </tr>
+          <tr>
+            <td>Severe Thinness</td>
+            <td> > 16</td>
+          </tr>
+          <tr>
+            <td>Moderate Thinness</td>
+            <td>16 - 17</td>
+          </tr>
+          <tr>
+            <td>Mild Thinness</td>
+            <td>17 - 18.5</td>
+          </tr>
+          <tr>
+            <td>Normal</td>
+            <td>18.5 - 25 </td>
+          </tr>
+          <tr>
+            <td>Overweight</td>
+            <td>25 - 30</td>
+          </tr>
+          <tr>
+            <td>
+              Obese Class I
+            </td>
+            <td>30 - 35</td>
+          </tr>
+          <tr>
+            <td>Obese Class II</td>
+            <td>35 - 40</td>
+          </tr>
+          <tr></tr>
+          <td style="color: red;">gtyt4</td>
+          <tr>
+            <td>Obese Class II</td>
+            <td>>40</td>
+          </tr>
+
+        </table>
+      </div>
+
+      <h1>BMI table for children and teens, age 2-20</h1>
+      <h5>The Centers for Disease Control and Prevention (CDC) recommends BMI categorization for children and teens
+        between age 2 and 20.</h5>
+
+      <div style=" display: flex; justify-content: center; align-items: center;">
+        <table border="3">
+          <tr>
+            <th>Category</th>
+            <th> Percentile Range</th>
+          </tr>
+          <tr>
+            <td>Underweight</td>
+            <td>
+              < 5%</td>
+          </tr>
+          <tr>
+            <td>Healthy weight</td>
+            <td>5% - 85%</td>
+          </tr>
+          <tr>
+            <td>At risk of overweight</td>
+            <td>85% - 95%</td>
+          </tr>
+          <tr>
+            <td>Overweight</td>
+            <td> >95%</td>
+          </tr>
+
+
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+
+</body>
+<script src="bmical.js"></script>
+
+</html>
